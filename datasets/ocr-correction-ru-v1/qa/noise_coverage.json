@@ -1,0 +1,95 @@
+{
+  "mode": "bounded",
+  "source": "synthetic_text_noise",
+  "verified": false,
+  "is_ocr": false,
+  "documents_read": 89,
+  "rows": 600,
+  "unique_clean": 600,
+  "seed": 261228,
+  "target_per_primary_type": 20,
+  "counts": {
+    "confusable_0": 20,
+    "confusable_1": 20,
+    "confusable_3": 20,
+    "confusable_4": 20,
+    "confusable_5": 20,
+    "confusable_6": 20,
+    "confusable_8": 20,
+    "confusable_9": 20,
+    "mixed_alphabet": 20,
+    "confusable_letter": 20,
+    "wrong_case": 20,
+    "extra_character": 20,
+    "missing_character": 20,
+    "repeated_character": 20,
+    "missing_space": 20,
+    "extra_space": 20,
+    "merged_words": 20,
+    "split_word": 20,
+    "line_break": 20,
+    "hyphenation": 20,
+    "lost_punctuation": 20,
+    "wrong_punctuation": 20,
+    "damaged_date": 20,
+    "damaged_phone": 20,
+    "damaged_person": 20,
+    "damaged_address": 20,
+    "damaged_bank": 20,
+    "mixed_rows": 20,
+    "mixed_columns": 20,
+    "multi_error": 20
+  },
+  "categories": {
+    "personal": 56,
+    "banking": 80,
+    "medical": 67,
+    "hr": 70,
+    "legal": 66,
+    "government": 54,
+    "accounting": 53,
+    "tables": 58,
+    "business": 46,
+    "negative": 50
+  },
+  "confusable_targets": {
+    "0": {
+      "О": 5,
+      "O": 5,
+      "о": 5,
+      "o": 5
+    },
+    "1": {
+      "I": 7,
+      "l": 7,
+      "|": 6
+    },
+    "3": {
+      "З": 10,
+      "з": 10
+    },
+    "4": {
+      "Ч": 20
+    },
+    "5": {
+      "S": 20
+    },
+    "6": {
+      "б": 10,
+      "Б": 10
+    },
+    "8": {
+      "В": 10,
+      "B": 10
+    },
+    "9": {
+      "g": 10,
+      "q": 10
+    }
+  },
+  "missing": [],
+  "below_target": [],
+  "offsets": "Unicode code points, absolute [start,end) in render.text. origin maps ocr_text index to render.text or null. clean_to_noise uses absolute offsets.",
+  "note": "Review only. ocr_text contains synthetic noise, not engine output. No digits removed. Sensitive digits unchanged.",
+  "sha256": "8e5b0567b4ed6bf868712f448b2f5c54ea6d1ced7a8434a652da1d7be4a35653"
+}

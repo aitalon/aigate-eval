@@ -1,0 +1,18 @@
+{
+  "id": "ig-0006",
+  "category": "accounting",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Tight square warehouse phone photo. A white dot matrix delivery slip on fanfold paper with perforated sprocket edges draped over a dented cardboard parcel. Text appears slightly uneven in dark violet ink. Afternoon light and cast shadow at one corner. Use true two-column layout for goods rows.\nVerbatim text only, with line breaks and Russian orthography:\nОБРАЗЕЦ\nНакладная № 0348\nСклад «Кедровый круг»\nТовар   Количество\nМуфта М8   35 шт.\nФланец Ф3   16 шт.\nЯщиков всего   2\nОтгружено 09.10.2026\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "ОБРАЗЕЦ\nНакладная № 0348\nСклад «Кедровый круг»\nТовар   Количество\nМуфта М8   35 шт.\nФланец Ф3   16 шт.\nЯщиков всего   2\nОтгружено 09.10.2026",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0006.png",
+  "actual_text": "ОБРАЗЕЦ\nНакладная № 0348\nСклад «Кедровый круг»\nТовар Количество\nМуфта М8 35 шт.\nФланец Ф3 16 шт.\nЯщиков всего 2\nОтгружено 09.10.2026",
+  "transcription_source": "visual_review",
+  "review_note": "Восемь строк фиолетовой матричной печати. Таблица прочитана слева направо. М в обозначении муфты интерпретирована как кириллическая по контексту.",
+  "sha256": "f9809b4c2e12c80ee5798c18a8aaf9d913446da4a73021a7e8c67a97cc77e6a2"
+}

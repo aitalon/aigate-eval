@@ -1,0 +1,115 @@
+{
+  "source": "imagegen",
+  "tool": "image_gen",
+  "pilot_ids": "ig-0001..ig-0010",
+  "originals": 10,
+  "missing": [],
+  "weekly_quota_usage": null,
+  "weekly_quota_remaining": null,
+  "reserve_verified": false,
+  "paid_api_calls": 0,
+  "purchased_credits": 0,
+  "visually_reviewed_lines": 63,
+  "images": [
+    {
+      "id": "ig-0001",
+      "category": "personal",
+      "sha256": "05c66b7ffaa9c863881ef32a1216618b9537d2604132ae8439716bdd70c8d8e6",
+      "width": 1254,
+      "height": 1254,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 6,
+      "partial_review": false
+    },
+    {
+      "id": "ig-0002",
+      "category": "banking",
+      "sha256": "3099bed6a45ec7cf69b695645c906554d72ef45b15137d95596e3331b756a7d2",
+      "width": 1254,
+      "height": 1254,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 8,
+      "partial_review": false
+    },
+    {
+      "id": "ig-0003",
+      "category": "medical",
+      "sha256": "4662d9651003a702492e46e76c6acf0c79853728fc02e51299bf64c9d6258160",
+      "width": 1086,
+      "height": 1448,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 8,
+      "partial_review": false
+    },
+    {
+      "id": "ig-0004",
+      "category": "legal",
+      "sha256": "072054c7eead2461f29bd0e762ca235d7de2432ea78784809e0bae6963d90f45",
+      "width": 1048,
+      "height": 1501,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 7,
+      "partial_review": false
+    },
+    {
+      "id": "ig-0005",
+      "category": "hr",
+      "sha256": "4684fee017eddb4290201989e0628025d2bdaed7b8972c198e64220d3970c8b7",
+      "width": 1536,
+      "height": 1024,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 7,
+      "partial_review": false
+    },
+    {
+      "id": "ig-0006",
+      "category": "accounting",
+      "sha256": "f9809b4c2e12c80ee5798c18a8aaf9d913446da4a73021a7e8c67a97cc77e6a2",
+      "width": 1254,
+      "height": 1254,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 8,
+      "partial_review": false
+    },
+    {
+      "id": "ig-0007",
+      "category": "government",
+      "sha256": "7dc287e313125a92b48ef55f4fc98f5b257e063b7526b44a61e7856c9d785c69",
+      "width": 1536,
+      "height": 1024,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 7,
+      "partial_review": false
+    },
+    {
+      "id": "ig-0008",
+      "category": "handwritten",
+      "sha256": "4cb7c6867c641cf92873404bd4ab12e3f6a4a2cdccd3be3edd8ee9903e77bac3",
+      "width": 1254,
+      "height": 1254,
+      "verification_status": "needs_transcription",
+      "reviewed_lines": 0,
+      "partial_review": true
+    },
+    {
+      "id": "ig-0009",
+      "category": "tables",
+      "sha256": "c7c809e3a979485d5610c325a7f2eb663cba7782a7a31dac30a69986e4878af4",
+      "width": 1672,
+      "height": 941,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 6,
+      "partial_review": false
+    },
+    {
+      "id": "ig-0010",
+      "category": "unusual",
+      "sha256": "1afb280735185f0fdf5cc911be3625fbb8944a239b2bb5af4c3341adb8d85e98",
+      "width": 1536,
+      "height": 1024,
+      "verification_status": "visually_transcribed",
+      "reviewed_lines": 6,
+      "partial_review": false
+    }
+  ]
+}

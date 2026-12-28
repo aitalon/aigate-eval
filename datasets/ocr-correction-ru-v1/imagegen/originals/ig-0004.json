@@ -1,0 +1,18 @@
+{
+  "id": "ig-0004",
+  "category": "legal",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Portrait vintage flatbed scan, close on the faded yellow half-page from an old archive. Ragged hole punch at left, small rust stain near top staple, one dark streak down the right margin, faint bleed-through. Text in faded black serif type; bottom corner bent. Documentary realism.\nVerbatim text only, with line breaks and Russian orthography:\nВЫПИСКА ИЗ АКТА № 31\nг. Новолесье   12 мая 2008 г.\nСтороны сверили опись.\nПриложение № 3 передано\nв двух экземплярах.\nРазногласий нет.\nАрхивный образец\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "ВЫПИСКА ИЗ АКТА № 31\nг. Новолесье   12 мая 2008 г.\nСтороны сверили опись.\nПриложение № 3 передано\nв двух экземплярах.\nРазногласий нет.\nАрхивный образец",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0004.png",
+  "actual_text": "ВЫПИСКА ИЗ АКТА № 31\nг. Новолесье 12 мая 2008 г.\nСтороны сверили опись.\nПриложение № 3 передано\nв двух экземплярах.\nРазногласий нет.\nАрхивный образец",
+  "transcription_source": "visual_review",
+  "review_note": "Семь строк. Просвечивание оборота исключено. Между городом и датой стоит один пробел.",
+  "sha256": "072054c7eead2461f29bd0e762ca235d7de2432ea78784809e0bae6963d90f45"
+}

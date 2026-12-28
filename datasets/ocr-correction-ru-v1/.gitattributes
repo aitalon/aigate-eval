@@ -1,0 +1,13 @@
+*.py text eol=lf
+*.lock text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.json text eol=lf
+*.jsonl -text
+*.gz -text -diff -delta
+*.zip -text -diff -delta
+*.png -text -diff -delta
+*.jpg -text -diff -delta
+*.html -text -diff

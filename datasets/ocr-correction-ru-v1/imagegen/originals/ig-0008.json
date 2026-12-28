@@ -1,0 +1,18 @@
+{
+  "id": "ig-0008",
+  "category": "handwritten",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. A close-up square picture of a torn-out squared notebook page, held to a metal filing cabinet by a single round red magnet. ALL the following Russian writing is handwritten in an ordinary flowing semi-cursive blue ballpoint, uneven baselines, occasional ink smudges, an underline beneath the final date. Strong side light.\nVerbatim text only, with line breaks and Russian orthography:\nСмена № 6\nЗабрать со склада\nкоробки 18 и 38.\nКлюч у Ирины.\nВернуть до 20.05.\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "Смена № 6\nЗабрать со склада\nкоробки 18 и 38.\nКлюч у Ирины.\nВернуть до 20.05.",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "needs_transcription",
+  "verified": false,
+  "filename": "ig-0008.png",
+  "actual_text": null,
+  "transcription_source": null,
+  "review_note": "Рукопись. В заголовке написано «Смена N 6», символ N без надстрочного кружка. После «38» штрих похож на запятую или вытянутую точку. Нужна независимая проверка пунктуации. Промпт не используется как эталон.",
+  "sha256": "4cb7c6867c641cf92873404bd4ab12e3f6a4a2cdccd3be3edd8ee9903e77bac3"
+}

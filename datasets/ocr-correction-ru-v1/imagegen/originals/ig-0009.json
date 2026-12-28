@@ -1,0 +1,18 @@
+{
+  "id": "ig-0009",
+  "category": "tables",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Close-up phone photo of a computer monitor showing a cropped spreadsheet with visible moire, faint reflections of a window and slight trapezoid perspective. Only the cells and their contents are in frame. White grid, deep-blue header row and yellow subtotal cells. Each row after title has three aligned columns.\nVerbatim text only, with line breaks and Russian orthography:\nСводка склада № 4\nКод   План   Факт\nКТ-018   80   78\nКТ-081   32   32\nРБ-354   16   17\nИтого   128   127\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "Сводка склада № 4\nКод   План   Факт\nКТ-018   80   78\nКТ-081   32   32\nРБ-354   16   17\nИтого   128   127",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0009.png",
+  "actual_text": "Сводка склада № 4\nКод План Факт\nКТ-018 80 78\nКТ-081 32 32\nРБ-354 16 17\nИтого 128 127",
+  "transcription_source": "visual_review",
+  "review_note": "На снимке экрана шесть строк, ячейки разделены одним пробелом. Буквы складских кодов интерпретированы как кириллические по контексту.",
+  "sha256": "c7c809e3a979485d5610c325a7f2eb663cba7782a7a31dac30a69986e4878af4"
+}

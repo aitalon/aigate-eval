@@ -1,0 +1,78 @@
+{
+  "scope": "All source texts and one clean in-memory render per template. No OCR or degradation audit.",
+  "status": "pass",
+  "issues": {},
+  "examples": [],
+  "categories": {
+    "personal": 1000,
+    "banking": 1000,
+    "medical": 1000,
+    "hr": 1000,
+    "legal": 1500,
+    "government": 1000,
+    "accounting": 1000,
+    "tables": 1000,
+    "business": 500,
+    "negative": 1000
+  },
+  "templates": 200,
+  "families": 82,
+  "unique_source_texts": 10000,
+  "documents_without_sensitive_fields": {
+    "negative": 1000
+  },
+  "label_counts": {
+    "PII.PASSPORT.RU": 1300,
+    "PII.PERSON": 19175,
+    "PII.DATE_OF_BIRTH": 1350,
+    "PII.BANK_ACCOUNT": 2425,
+    "PII.ADDRESS": 2825,
+    "PII.PHONE": 3000,
+    "PII.EMAIL": 2875,
+    "PII.INN": 1625,
+    "PII.KPP": 650,
+    "PII.BIK": 850,
+    "PII.OMS": 400,
+    "PII.BANK_CARD": 150,
+    "PII.SNILS": 550,
+    "PII.DRIVER_LICENSE": 200,
+    "PII.VEHICLE_REGISTRATION": 600,
+    "PII.VIN": 350,
+    "PII.OGRN": 300,
+    "CONFIDENTIAL.BUSINESS": 600,
+    "PII.DMS": 350
+  },
+  "valid_checkdigits": {
+    "account": 2175,
+    "orginn": 1250,
+    "corr": 250,
+    "oms": 400,
+    "inn": 375,
+    "card": 150,
+    "snils": 550,
+    "vin": 350,
+    "ogrn": 300
+  },
+  "negative_invalid_checkdigits": {
+    "snils": 58,
+    "inn": 41,
+    "ogrn": 57,
+    "card": 52,
+    "orginn": 42
+  },
+  "negative_control_templates": 20,
+  "quantity_times_price_checks": 1700,
+  "render_sample": {
+    "unique_bgr": 200,
+    "cells_min_px": 18,
+    "cells_under_14px": 0,
+    "lines": 5401,
+    "blocks": 1231,
+    "words": 11240,
+    "entities": 795,
+    "character_advances": 82099
+  },
+  "sha256_rule": "SHA256 of sorted 'document_id hex_digest\\n' rows. Sources use UTF-8 with LF between rows, two spaces between cells and no footer. Images use raw BGR bytes.",
+  "texts_sha256": "707082853039d49d6338ae30928bb55451f01d8c3289e64151bcd4a9485f988e",
+  "sample_bgr_sha256": "fcb17161c47374637fc9a2d53c366a04f35d33cbd0aae8cde0291f7fbad12a40"
+}

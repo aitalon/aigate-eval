@@ -1,0 +1,18 @@
+{
+  "id": "ig-0019",
+  "category": "tables",
+  "prompt": "Use case: photorealistic-natural. For a fictional Russian OCR training collection. Authentic landscape smartphone photograph of a printed stocktaking table clipped to a worn brown hardboard clipboard. Slight perspective and a yellowed fold across the letter-sized sheet. A metal clip casts a shadow over the blank top edge of the sheet. A deep burgundy header and four white data rows with thin black gridlines. Large type. Three columns in the order shown, a single inventory item per row with counts aligned right. The paper fills the photograph.\nThe text must be exactly the following Russian lines:\nОПИСЬ ИМУЩЕСТВА\nПредмет    Зал    Штук\nСтол    15    12\nСтул    15    47\nЛампа    18    65\nШкаф    21    38\nNo extra words, numbers, logos, watermarks, machine-readable codes or real personal data. Keep all letters legible.",
+  "expected_content": "ОПИСЬ ИМУЩЕСТВА\nПредмет    Зал    Штук\nСтол    15    12\nСтул    15    47\nЛампа    18    65\nШкаф    21    38",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0019.png",
+  "actual_text": "ОПИСЬ ИМУЩЕСТВА\nПредмет  Зал  Штук\nСтол  15  12\nСтул  15  47\nЛампа  18  65\nШкаф  21  38",
+  "transcription_source": "visual_review",
+  "review_note": "Портретная ориентация. Заголовок, названия трёх столбцов и четыре ряда прочитаны слева направо. Между ячейками поставлены два пробела. Сгиб между вторым и третьим рядами не мешает чтению.",
+  "sha256": "0bafad2543b5f43b03c632b716af65374321faff33409e2cd751c511f04cd2dc"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ig-0020",
+  "category": "unusual",
+  "prompt": "Use case: photorealistic-natural. For a fictional Russian OCR training collection. Square everyday macro photograph of one detached paper queue ticket from a repair shop, resting on a chipped dark green painted metal counter. The small cream and yellow rectangular ticket fills the frame. Perforated ragged short edge, one corner missing in the blank margin, light crease and a paper fibre, fading thermal ink and diagonal natural window light. A big bold queue number under a narrow heading and the service name under it. Plain separators, no illustrations or pen marks.\nThe text must be exactly the following Russian lines:\nОТРЫВНОЙ ТАЛОН\n№ 073\nРемонт часов\nОкно 4\n27.05.2025\nВремя 13:40\nNo extra words, numbers, logos, watermarks, machine-readable codes or real personal data. Keep all letters legible.",
+  "expected_content": "ОТРЫВНОЙ ТАЛОН\n№ 073\nРемонт часов\nОкно 4\n27.05.2025\nВремя 13:40",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0020.png",
+  "actual_text": "ОТРЫВНОЙ ТАЛОН\n№ 073\nРемонт часов\nОкно 4\n27.05.2025\nВремя 13:40",
+  "transcription_source": "visual_review",
+  "review_note": "Шесть строк. Перед цифрами 73 отчётливо виден ноль. Надрыв верхнего правого угла и перфорация снизу вне текста.",
+  "sha256": "7432f5ca3c332b833494b54f546f87c06c734f1d004cbf73ccbe5e0df674bf1b"
+}

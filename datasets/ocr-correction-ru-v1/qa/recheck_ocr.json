@@ -1,0 +1,1 @@
+{"status":"pass","templates":200,"scope":"First document per template, local CPU. Exact output except elapsed_ms.","checks":{"tesseract":{"clean":200,"scan":200,"phone":200,"low":200,"extreme":200},"rapidocr":{"clean":40,"scan":40,"phone":40,"low":40,"extreme":40}},"total":1200,"mismatches":[]}

@@ -1,0 +1,18 @@
+{
+  "id": "ig-0023",
+  "category": "legal",
+  "prompt": "Use case: photorealistic-natural. Portrait-format candid smartphone photo of a fictional Russian supply contract for OCR testing. In a dim old office at dusk a sheet of slightly wavy warm-grey paper sits obliquely on a dark brown desk. The photographer's phone casts a distinct soft-edged rectangular shadow across the lower right of the sheet from a single weak desk lamp. Slight realistic low-light grain and warm colour cast. The upper strip of the sheet is folded forward to form a broad horizontal flap with a pronounced crease above the heading; the heading sits just below this fold. The entire page nearly fills the photo. A small yellow square sticky note with its corner lifting is stuck to the wide blank margin on the right, clear of the body text. A naturally annotated working copy. Large crisp black Cyrillic serif print; section headings in bold, paragraphs on separate lines. Exactly these printed lines:\nДОГОВОР ПОСТАВКИ № 47\n14 августа 2025 года\nПоставщик — ООО «Лунный эскиз»\nПокупатель — АО «Пробный берег»\n1. Предмет договора\nПоставщик передаёт 36 датчиков.\n2. Условия поставки\nДоставка до 26 августа 2025 года.\n3. Расчёты\nОплата в течение пяти рабочих дней.\nУЧЕБНЫЙ ОБРАЗЕЦ\nHandwritten annotations in casual blue ballpoint: to the right of the first clause add “проверено” with a short underline and beside the delivery clause write “срок?” with a small curved arrow. In green pencil on the yellow sticky note write “На сверку”. All three short notes and every printed line should be visible and legible despite the varying light. No other words, no logos, no signatures, no authentic company names or personal information.",
+  "expected_content": "ДОГОВОР ПОСТАВКИ № 47\n14 августа 2025 года\nПоставщик — ООО «Лунный эскиз»\nПокупатель — АО «Пробный берег»\n1. Предмет договора\nПоставщик передаёт 36 датчиков.\n2. Условия поставки\nДоставка до 26 августа 2025 года.\n3. Расчёты\nОплата в течение пяти рабочих дней.\nУЧЕБНЫЙ ОБРАЗЕЦ\nпроверено\nсрок?\nНа сверку",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0023.png",
+  "actual_text": "ДОГОВОР ПОСТАВКИ № 47\n14 августа 2025 года\nПоставщик — ООО «Лунный эскиз»\nПокупатель — АО «Пробный берег»\n1. Предмет договора\nПоставщик передаёт 36 датчиков.\n2. Условия поставки\nДоставка до 26 августа 2025 года.\n3. Расчёты\nОплата в течение пяти рабочих дней.\nУЧЕБНЫЙ ОБРАЗЕЦ\nНа\nсверку\nпроверено\nсрок?",
+  "transcription_source": "visual_review",
+  "review_note": "Прочитаны 11 печатных строк, затем пометки в правом поле сверху вниз. На жёлтом стикере два слова в две строки. Подчёркивание и стрелка не входят в текст. Сгиб и тень не перекрывают буквы.",
+  "sha256": "e9122074960f6eff43027bf911a755ad676921fee781aabcb8c66d67d7d3beb8"
+}

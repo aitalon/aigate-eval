@@ -1,0 +1,18 @@
+{
+  "id": "ig-0010",
+  "category": "unusual",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. A documentary macro phone photo in a dim machinery shop, tight on a stained off-white equipment inspection tag threaded with coarse twine and tied to a dark green metal pump. Diagonal perspective, narrow dark border, chipped corner. Text is stamped in clear heavy black industrial stencil type, fully readable.\nVerbatim text only, with line breaks and Russian orthography:\nПРОВЕРЕНО\nНасос НБ-408\nСерия 80351\nДавление 0,6 МПа\nСтенд № 9\nСрок 11.2027\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "ПРОВЕРЕНО\nНасос НБ-408\nСерия 80351\nДавление 0,6 МПа\nСтенд № 9\nСрок 11.2027",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0010.png",
+  "actual_text": "ПРОВЕРЕНО\nНасос НБ-408\nСерия 80351\nДавление 0,6 МПа\nСтенд № 9\nСрок 11.2027",
+  "transcription_source": "visual_review",
+  "review_note": "Шесть строк на бирке. Сохранены трафаретные прописные обозначения и десятичная запятая; пятна по краям не учитываются.",
+  "sha256": "1afb280735185f0fdf5cc911be3625fbb8944a239b2bb5af4c3341adb8d85e98"
+}

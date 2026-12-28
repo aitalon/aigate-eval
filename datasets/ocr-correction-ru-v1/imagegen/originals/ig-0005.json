@@ -1,0 +1,18 @@
+{
+  "id": "ig-0005",
+  "category": "hr",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Office phone photo taken obliquely over a messy desk. A hand in a green sleeve pinches the edge of a folded HR notice in focus, against an out-of-focus laptop keyboard. Black laser printed sans-serif, bold centered title, thin bright orange header rule. Sheet fills the image.\nVerbatim text only, with line breaks and Russian orthography:\nООО «Янтарный скат»\nИЗВЕЩЕНИЕ ОБ ОТПУСКЕ\nСотрудник Гарифуллин Р. И.\nОтдел снабжения\nС 04.08.2026 по 17.08.2026\nОснование — график № 12\nУчебная копия\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "ООО «Янтарный скат»\nИЗВЕЩЕНИЕ ОБ ОТПУСКЕ\nСотрудник Гарифуллин Р. И.\nОтдел снабжения\nС 04.08.2026 по 17.08.2026\nОснование — график № 12\nУчебная копия",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0005.png",
+  "actual_text": "ООО «Янтарный скат»\nИЗВЕЩЕНИЕ ОБ ОТПУСКЕ\nСотрудник Гарифуллин Р. И.\nОтдел снабжения\nС 04.08.2026 по 17.08.2026\nОснование — график № 12\nУчебная копия",
+  "transcription_source": "visual_review",
+  "review_note": "Семь строк, горизонтальный сгиб проходит между названием отдела и датами.",
+  "sha256": "4684fee017eddb4290201989e0628025d2bdaed7b8972c198e64220d3970c8b7"
+}

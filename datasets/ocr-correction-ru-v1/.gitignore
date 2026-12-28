@@ -1,0 +1,20 @@
+.runtime/
+.venv/
+models/
+__pycache__/
+.ruff_cache/
+*.part
+*.log
+run-*.lock
+.pilot/
+# Restored from snapshot/ or regenerated locally.
+/images/
+/shards/
+/checkpoints/
+/logs/
+/review/
+/documents.jsonl
+/pairs.jsonl
+/prepared.index.jsonl
+/checksums.jsonl
+/report.html

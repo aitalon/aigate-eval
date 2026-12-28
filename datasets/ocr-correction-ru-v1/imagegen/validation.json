@@ -1,0 +1,1 @@
+{"status":"pass","originals":23,"unique_images":115,"ocr_reads":{"tesseract":115,"rapidocr":115},"images_with_approximate_lines":50,"review_only_pairs":220,"training_pairs":0,"review_sha256":"2dec09ec60e7a1555d0659a0b4ff1a52bc06939043acd9b46133dffe17b00fe3","manifest_sha256":"3a414fe22d49d02f94cc315cd39e57261c360e52f815b0b763e2ed29677467a8"}

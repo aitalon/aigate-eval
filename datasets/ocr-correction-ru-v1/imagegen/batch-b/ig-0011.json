@@ -1,0 +1,18 @@
+{
+  "id": "ig-0011",
+  "category": "personal",
+  "prompt": "Use case: photorealistic-natural. A genuine-looking photograph of a fictional Russian document for a synthetic OCR dataset. Square candid photo in a parked training car on an overcast day. A hand holds the edge of a light-green ruled driving school practice slip laid over the dark steering wheel. The full rectangular paper takes 85% of the frame, seen slightly from the side, with soft, uneven side lighting. Dark green typeset header and clearly handwritten blue ballpoint entries. A punched hole at one blank corner. This is a classroom record of one driving lesson, clearly marked as a training sample. No license, no portrait, no official insignia.\nVerbatim Cyrillic text, keeping the line breaks:\nУЧЕБНЫЙ ОБРАЗЕЦ\nАвтошкола «Поворотик»\nЛист вождения № 703\nКурсант Клёнов Матвей\nГруппа 6Б\nДата 05.11.2025\nМанёвр «Змейка»\nЗанятие 8 из 12\nAll data and entities are invented. Keep each line sharply legible. No other text anywhere, no logos, machine codes, real bank information or official marks.",
+  "expected_content": "УЧЕБНЫЙ ОБРАЗЕЦ\nАвтошкола «Поворотик»\nЛист вождения № 703\nКурсант Клёнов Матвей\nГруппа 6Б\nДата 05.11.2025\nМанёвр «Змейка»\nЗанятие 8 из 12",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0011.png",
+  "actual_text": "УЧЕБНЫЙ ОБРАЗЕЦ\nАвтошкола «Поворотик»\nЛист вождения № 703\nКурсант Клёнов Матвей\nГруппа 6Б\nДата 05.11.2025\nМанёвр «Змейка»\nЗанятие 8 из 12",
+  "transcription_source": "visual_review",
+  "review_note": "Восемь строк на зелёном бланке. Синие рукописные значения, буква ё в фамилии и группа 6Б различимы. Рука не перекрывает буквы.",
+  "sha256": "2779048908630cac45df90e99d525df286e6d3a86beb8ab390267ddaf9294bc2"
+}

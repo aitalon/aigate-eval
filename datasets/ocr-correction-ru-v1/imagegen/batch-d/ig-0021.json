@@ -1,0 +1,18 @@
+{
+  "id": "ig-0021",
+  "category": "accounting",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. A single documentary smartphone photograph of TWO DIFFERENT PARTIALLY OVERLAPPING physical papers, never a collage, both in the same frame. A broad cream training acceptance certificate angled slightly counter-clockwise sits behind a small pale blue payment tear-off stub, which is rotated clockwise diagonally across the lower right corner of the certificate. On a worn ash office desk with warm side light, subtle folds and natural contact shadows. The front check visibly overlaps a blank corner, leaving both sets of text visible. On the back sheet, the title and first six lines of text through «ООО «Тихоцвет»» in serif, with two DIFFERENT blue ink handwritten abstract signature squiggles next to the two fictional company names. On the foreground slip only, the last five lines starting with «ПЛАТЁЖНЫЙ КОРЕШОК», black monospaced receipt printing with dotted perforation. Handwritten signatures are abstract pen strokes, not additional text. Use large readable Cyrillic and clearly distinguish the pale blue stub and the cream act. No other paper in the photo.\nVerbatim text only, with line breaks and Russian orthography:\nУЧЕБНЫЙ АКТ № 017\nПриёмка работ\nОт 16.07.2026\nПретензий нет.\nООО «Два фонаря»\nООО «Тихоцвет»\nПЛАТЁЖНЫЙ КОРЕШОК\nОбразец № 0081\nПо акту № 017\nСумма 4 320,00 руб.\nОплачено 18.07.2026\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "УЧЕБНЫЙ АКТ № 017\nПриёмка работ\nОт 16.07.2026\nПретензий нет.\nООО «Два фонаря»\nООО «Тихоцвет»\nПЛАТЁЖНЫЙ КОРЕШОК\nОбразец № 0081\nПо акту № 017\nСумма 4 320,00 руб.\nОплачено 18.07.2026",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0021.png",
+  "actual_text": "УЧЕБНЫЙ АКТ № 017\nПриёмка работ\nОт 16.07.2026\nПретензий нет.\nООО «Два фонаря»\nООО «Тихоцвет»\nПЛАТЁЖНЫЙ КОРЕШОК\nОбразец № 0081\nПо акту № 017\nСумма 4 320,00 руб.\nОплачено 18.07.2026",
+  "transcription_source": "visual_review",
+  "review_note": "Два частично перекрывающихся листа. Видимый печатный текст прочитан сначала на акте (строки 1–6), затем на голубом корешке (7–11). Два росчерка без различимых букв не транскрибированы. Скрытая часть нижнего листа и поля за краями кадра не реконструировались.",
+  "sha256": "9f57155cb8bfb671136ab337037bf7c953c1d7f4d63a6d71b4d70fc48a6470e8"
+}

@@ -1,0 +1,366 @@
+{
+  "documents": 10000,
+  "verified_images": 50000,
+  "parts": [
+    {
+      "file": "pages/pages-000.zip",
+      "bytes": 14781219,
+      "sha256": "f0928bd3162291744446debe5c32aeccf3b91bb96ddd0f799e500c195e1234aa",
+      "first": 1,
+      "last": 250,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-001.zip",
+      "bytes": 14488254,
+      "sha256": "e3df2d0ab6ffc669cfc56d0371bf66587c85a2e2a2de18c75359a34e17b0027f",
+      "first": 251,
+      "last": 500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-002.zip",
+      "bytes": 14440299,
+      "sha256": "f42d207ae32f9bec42e288215e5ee7bde81bbdc2469b567af660099f90f61446",
+      "first": 501,
+      "last": 750,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-003.zip",
+      "bytes": 14310648,
+      "sha256": "4481f24034291e01417fe3f0924b28a56257434263641e313883b6ab16f923a0",
+      "first": 751,
+      "last": 1000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-004.zip",
+      "bytes": 15919993,
+      "sha256": "7b812913bb64a759b9a23b81bc5151bfc9360298eca5a34438d7161d93f6a03d",
+      "first": 1001,
+      "last": 1250,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-005.zip",
+      "bytes": 15380874,
+      "sha256": "71a155e9a57ac66afe4ffd971fe81e5982a2b25cb0516054e2a8cdbe9aff046a",
+      "first": 1251,
+      "last": 1500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-006.zip",
+      "bytes": 15575571,
+      "sha256": "2b0e8520e81b5eaaf9cbb149029b53834c59878a91e75bffa61df4c2988779f7",
+      "first": 1501,
+      "last": 1750,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-007.zip",
+      "bytes": 15571261,
+      "sha256": "d3e0de702858468c86624d4bd426f3540682b8a5c6579d73695c7a60fde1c867",
+      "first": 1751,
+      "last": 2000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-008.zip",
+      "bytes": 15462202,
+      "sha256": "e040490cdbd2f5f7dd02f8efaa595e53107e16012e839b21342a696d54db529d",
+      "first": 2001,
+      "last": 2250,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-009.zip",
+      "bytes": 15132577,
+      "sha256": "aeb51a9990bce136d974544fea91da8852f9af9849fc4b56208dd9e730217d7d",
+      "first": 2251,
+      "last": 2500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-010.zip",
+      "bytes": 15068965,
+      "sha256": "1a4457b35d1d9e968a909e2514ad0d8e49ae92e4b88765ea23c07b3756ba7ea9",
+      "first": 2501,
+      "last": 2750,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-011.zip",
+      "bytes": 15126352,
+      "sha256": "51798b26f8dc4fb0542d7fc5c58ae69d3bcf02952d023f78455a31a3aa7393e3",
+      "first": 2751,
+      "last": 3000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-012.zip",
+      "bytes": 16075788,
+      "sha256": "8060de3f7dbbed86542179fbc670b2e71f0e1833c1a9fae0eb28bf51ca3f3e5b",
+      "first": 3001,
+      "last": 3250,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-013.zip",
+      "bytes": 15638827,
+      "sha256": "393c0485aee0de6c34756b8a6bd353b3045c1e1455c2818a956bb4a7536a9d23",
+      "first": 3251,
+      "last": 3500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-014.zip",
+      "bytes": 15700335,
+      "sha256": "ad6a4885cf1cea8334e77d1ca18b82acf9716b5ed26f5a8b805b3caa06bd6303",
+      "first": 3501,
+      "last": 3750,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-015.zip",
+      "bytes": 15677620,
+      "sha256": "c2f6c89b81fbcb0bb31b4e7d997a8b1c1ec5a395a3ebe581c55b27f040f68616",
+      "first": 3751,
+      "last": 4000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-016.zip",
+      "bytes": 17309100,
+      "sha256": "f7c19105d2c506a14de7ac1c782fe798494a38f5ceaed0d6c2ae85ead8796e37",
+      "first": 4001,
+      "last": 4250,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-017.zip",
+      "bytes": 16727845,
+      "sha256": "602f26951faa0dc7613be23ea02f9c79c7e1b8fa279e7e6642a4067de666613d",
+      "first": 4251,
+      "last": 4500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-018.zip",
+      "bytes": 16728991,
+      "sha256": "fce98586639340d884779a22d87f734c8039c0e870112d1afdb8949a7c87483e",
+      "first": 4501,
+      "last": 4750,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-019.zip",
+      "bytes": 16874970,
+      "sha256": "5dc70af2eafdf32bf6725f4788c5111b04ba702d2786287a45d2f4d5baae44f1",
+      "first": 4751,
+      "last": 5000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-020.zip",
+      "bytes": 16616223,
+      "sha256": "afbfac09507b637e693596bba844c3c3e184a57fe80a4e533921ff6c0fcdbe34",
+      "first": 5001,
+      "last": 5250,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-021.zip",
+      "bytes": 16872956,
+      "sha256": "ecbe42acb78304dbddd56850c947415c4e348cb0dc924c5fc36372e8ddbf9798",
+      "first": 5251,
+      "last": 5500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-022.zip",
+      "bytes": 15963020,
+      "sha256": "9c93a54ba77d6af0988a47cd30e0c1f4159c487c30ad716d17a690cc23cf437c",
+      "first": 5501,
+      "last": 5750,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-023.zip",
+      "bytes": 15612665,
+      "sha256": "1af023492f0a14ddb1974718107293434b958135051b4456d32922dd5085c18a",
+      "first": 5751,
+      "last": 6000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-024.zip",
+      "bytes": 15582631,
+      "sha256": "19ba5be0be240644e728d2c12a5ab5531d8f8c469936aa7371ed3c6cd6cf1f2d",
+      "first": 6001,
+      "last": 6250,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-025.zip",
+      "bytes": 15660786,
+      "sha256": "3d8ee18f0dd4cfed5ba89f98ea70233db158f0374a88584f743a03b42a04b029",
+      "first": 6251,
+      "last": 6500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-026.zip",
+      "bytes": 16935036,
+      "sha256": "93e17d727da1522736a870e070ba40f101d8a2668717399e99c595c10687f808",
+      "first": 6501,
+      "last": 6750,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-027.zip",
+      "bytes": 16456071,
+      "sha256": "87db93f0e60575909e2976c5db492089af9b853940e29dd341e0035e2f16b23b",
+      "first": 6751,
+      "last": 7000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-028.zip",
+      "bytes": 16344918,
+      "sha256": "6d1bdabd450db4f81de6f4d6976aee99b75373f4f5b6278b1727133f57396030",
+      "first": 7001,
+      "last": 7250,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-029.zip",
+      "bytes": 16475507,
+      "sha256": "50ee705673f5821b6846e7e3783ade8a252a47d995f6927f8e927a402f1ee821",
+      "first": 7251,
+      "last": 7500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-030.zip",
+      "bytes": 18177953,
+      "sha256": "8c050806eb4a2c23662a2301702fc4aef01bb308ea6b97838e749ffd0a0ca508",
+      "first": 7501,
+      "last": 7750,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-031.zip",
+      "bytes": 17749163,
+      "sha256": "a18fd8a7537d72f41dda9f2e879036b8dba47dd208a04c9801a61158f2830b6c",
+      "first": 7751,
+      "last": 8000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-032.zip",
+      "bytes": 17850734,
+      "sha256": "4c04c6e2fbe5697e0464358d81c266792665ac7c069e688712d1af94e4881481",
+      "first": 8001,
+      "last": 8250,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-033.zip",
+      "bytes": 17683508,
+      "sha256": "7dbe7d29b88afb86094b1327a2d855c997d11817f2e787d43953ffc1738cc1ab",
+      "first": 8251,
+      "last": 8500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-034.zip",
+      "bytes": 16083750,
+      "sha256": "6df037929f2e0c528236d68b11156536e3c4c4456bb14fc21bbb5cfdce45ce28",
+      "first": 8501,
+      "last": 8750,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-035.zip",
+      "bytes": 15668115,
+      "sha256": "c4fdff4d50353638ee23040f62ff0b4552574ccf0a27679eb45cc79cda566ee0",
+      "first": 8751,
+      "last": 9000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-036.zip",
+      "bytes": 14653509,
+      "sha256": "badd382bd1daeae3a5df8f271f6d1d0383b08579c3b69e313b456afac3d2f920",
+      "first": 9001,
+      "last": 9250,
+      "checkpoints": 1020,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-037.zip",
+      "bytes": 14344148,
+      "sha256": "594e643c16a61b75bd378b5597e4c4eeb2a93469c556b4e4858af0a48645b28e",
+      "first": 9251,
+      "last": 9500,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-038.zip",
+      "bytes": 14285134,
+      "sha256": "d4795f688baf72b7652c7b1df214ab85bf115ff380141873f263672095d59a78",
+      "first": 9501,
+      "last": 9750,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    },
+    {
+      "file": "pages/pages-039.zip",
+      "bytes": 14328052,
+      "sha256": "b493b596be13ef16725c52f6c53b707c296de58810873764020551a900b058a3",
+      "first": 9751,
+      "last": 10000,
+      "checkpoints": 1000,
+      "verified_images": 1250
+    }
+  ]
+}

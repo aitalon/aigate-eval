@@ -1,0 +1,18 @@
+{
+  "id": "ig-0017",
+  "category": "government",
+  "prompt": "Use case: photorealistic-natural. For a fictional Russian OCR training collection. Authentic amateur overhead mobile phone snapshot in dim evening light. A folded rectangular off-white utility payment receipt lies on a pebbled slate-grey kitchen countertop in a clear plastic sleeve. Thumb dent, slight reflected highlight across blank edge, diagonal shadow, a pale tea ring in a margin; all text in focus. The document fills the square frame. Faded black serif print with dark blue header and pale blue horizontal rules, two charges and a bold total at bottom.\nThe text must be exactly the following Russian lines:\nКВИТАНЦИЯ ЖКХ\nУК «Тестовый двор»\nНоябрь 2025\nЛицевой счёт 000078\nВода  410,25 руб.\nТепло  980,00 руб.\nИТОГО  1390,25 руб.\nОБРАЗЕЦ\nNo extra words, numbers, logos, watermarks, machine-readable codes or real personal data. Keep all letters legible.",
+  "expected_content": "КВИТАНЦИЯ ЖКХ\nУК «Тестовый двор»\nНоябрь 2025\nЛицевой счёт 000078\nВода  410,25 руб.\nТепло  980,00 руб.\nИТОГО  1390,25 руб.\nОБРАЗЕЦ",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0017.png",
+  "actual_text": "КВИТАНЦИЯ ЖКХ\nУК «Тестовый двор»\nНоябрь 2025\nЛицевой счёт 000078\nВода  410,25 руб.\nТепло  980,00 руб.\nИТОГО  1390,25 руб.\nОБРАЗЕЦ",
+  "transcription_source": "visual_review",
+  "review_note": "Прочитаны восемь строк. Границы столбцов перед суммами отмечены двойным пробелом. На сгибе и под бликами текст различим.",
+  "sha256": "349c77a98585ce0f91064507177be72b2e9395fba52d020f7cf4b9a0c72ca31e"
+}

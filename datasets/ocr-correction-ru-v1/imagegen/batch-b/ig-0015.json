@@ -1,0 +1,18 @@
+{
+  "id": "ig-0015",
+  "category": "legal",
+  "prompt": "Use case: photorealistic-natural. A genuine-looking photograph of a fictional Russian document for a synthetic OCR dataset. Portrait archival photograph of one lightly yellowed and creased Russian handover act on thin cream paper from an old folder, dark typewriter serif characters in black ink. Two small rusty staple holes near top left, slight coffee ring across right blank margin, bent lower corner, natural daylight from a high window. Neatly centered title, left aligned statements. A tilted blue rectangular stamp contains only the last line in the supplied text. Edge of a blank paper folder in the background. Entire act readable almost full-frame, no signatures or seals.\nVerbatim Cyrillic text, keeping the line breaks:\nАКТ ПРИЁМА № 34\nг. Томск, 12 мая 2024 г.\nПередан комплект чертежей\nк договору № 08-Ч\nЛистов 18\nЭкземпляров 2\nЗамечаний нет\nПередал Белов А. П.\nПриняла Шилова Е. Л.\nУЧЕБНЫЙ МАКЕТ\nAll data and entities are invented. Keep each line sharply legible. No other text anywhere, no logos, machine codes, real bank information or official marks.",
+  "expected_content": "АКТ ПРИЁМА № 34\nг. Томск, 12 мая 2024 г.\nПередан комплект чертежей\nк договору № 08-Ч\nЛистов 18\nЭкземпляров 2\nЗамечаний нет\nПередал Белов А. П.\nПриняла Шилова Е. Л.\nУЧЕБНЫЙ МАКЕТ",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0015.png",
+  "actual_text": "АКТ ПРИЁМА № 34\nг. Томск, 12 мая 2024 г.\nПередан комплект чертежей\nк договору № 08-Ч\nЛистов 18\nЭкземпляров 2\nЗамечаний нет\nПередал Белов А. П.\nПриняла Шилова Е. Л.\nУЧЕБНЫЙ МАКЕТ",
+  "transcription_source": "visual_review",
+  "review_note": "На пожелтевшей бумаге читаются девять машинописных строк и синяя наклонная надпись штампа. Сверены «Ё» в заголовке, «Ч» в номере договора и инициалы.",
+  "sha256": "0278dd221c0132f69babce3f318244bac157f57c58ae52ee20594b937f56e452"
+}

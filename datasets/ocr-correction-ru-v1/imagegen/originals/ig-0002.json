@@ -1,0 +1,18 @@
+{
+  "id": "ig-0002",
+  "category": "banking",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Close-up square phone photo of a crumpled vertical strip of white thermal receipt paper lying diagonally on a dark gray laminate counter, faint brown stain low on the right. Printed monospaced transaction receipt, slightly faded thermal digits. No handwriting.\nVerbatim text only, with line breaks and Russian orthography:\nБанк «Северная волна»\nУЧЕБНАЯ КВИТАНЦИЯ\n17.04.2026  09:38\nОперация 008153\nПеревод 3 580,00 руб.\nКомиссия 12,50 руб.\nКарта •••• 0418\nИсполнено\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "Банк «Северная волна»\nУЧЕБНАЯ КВИТАНЦИЯ\n17.04.2026  09:38\nОперация 008153\nПеревод 3 580,00 руб.\nКомиссия 12,50 руб.\nКарта •••• 0418\nИсполнено",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0002.png",
+  "actual_text": "Банк «Северная волна»\nУЧЕБНАЯ КВИТАНЦИЯ\n17.04.2026 09:38\nОперация 008153\nПеревод 3 580,00 руб.\nКомиссия 12,50 руб.\nКарта •••• 0418\nИсполнено",
+  "transcription_source": "visual_review",
+  "review_note": "Проверены восемь строк термопечати, включая четыре точки и последние цифры карты. Интервалы между полями нормализованы.",
+  "sha256": "3099bed6a45ec7cf69b695645c906554d72ef45b15137d95596e3331b756a7d2"
+}

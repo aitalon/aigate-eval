@@ -1,0 +1,18 @@
+{
+  "id": "ig-0012",
+  "category": "banking",
+  "prompt": "Use case: photorealistic-natural. A genuine-looking photograph of a fictional Russian document for a synthetic OCR dataset. Portrait phone photograph of a narrow, wrinkled off-white thermal deposit receipt on a dark worn granite counter, with a torn zigzag bottom, a rolled top corner, a few pale thermal print streaks, faded black monospaced dot-matrix typography. Realistic folds and a vertical band of soft shadow. The paper is almost full frame and very slightly askew. Centre the header, align labels and figures on the receipt. This is fictional training material with no legal value.\nVerbatim Cyrillic text, keeping the line breaks:\nУЧЕБНЫЙ ЧЕК\nКасса «Север-Демо»\nВНЕСЕНИЕ НАЛИЧНЫХ\n17.04.2026  16:38\nТерминал 04-187\nОперация № 03862\nСумма  8 560,00 руб.\nКомиссия  0,00 руб.\nНЕ ДЛЯ ОПЛАТЫ\nAll data and entities are invented. Keep each line sharply legible. No other text anywhere, no logos, machine codes, real bank information or official marks.",
+  "expected_content": "УЧЕБНЫЙ ЧЕК\nКасса «Север-Демо»\nВНЕСЕНИЕ НАЛИЧНЫХ\n17.04.2026  16:38\nТерминал 04-187\nОперация № 03862\nСумма  8 560,00 руб.\nКомиссия  0,00 руб.\nНЕ ДЛЯ ОПЛАТЫ",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0012.png",
+  "actual_text": "УЧЕБНЫЙ ЧЕК\nКасса «Север-Демо»\nВНЕСЕНИЕ НАЛИЧНЫХ\n17.04.2026  16:38\nТерминал 04-187\nОперация № 03862\nСумма      8 560,00 руб.\nКомиссия       0,00 руб.\nНЕ ДЛЯ ОПЛАТЫ",
+  "transcription_source": "visual_review",
+  "review_note": "Девять строк на смятой термобумаге. Различимы ведущие нули в номерах и запятые в суммах. Между колонками пробелы подсчитаны по шагу печати.",
+  "sha256": "d528293d26c2fba607e4259e333973f888fc2343e598898c32e0887d261008ca"
+}

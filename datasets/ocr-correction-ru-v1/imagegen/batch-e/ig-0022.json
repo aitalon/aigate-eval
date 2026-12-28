@@ -1,0 +1,18 @@
+{
+  "id": "ig-0022",
+  "category": "medical",
+  "prompt": "Use case: photorealistic-natural. Square documentary photograph for a fictional Russian OCR training set. An old 1980s clinic appointment ticket from an archive. It is a faded landscape-format thin pale ochre paper slip with frayed edges, a small crease, and a large irregular dried moisture tide mark bleeding brown along one edge. Shot nearly full-frame straight down on the surface of a slightly darker buff folder under muted archive room lighting. Slightly misaligned large dark Cyrillic lead type, with the fields in vintage faded typewriter ink and a few faint horizontal rules. All letters large. A worn violet rectangular rubber stamp angled at the lower right overlaps the printed date and the final digits of the time just enough to stress character recognition. The stamp has a double outline and bears ONLY the last word of the text below. Never repeat that word or add text. Keep the rest of the paper unmarked. Exact text with each line in its own row:\nУчебный архив\nТАЛОН НА ПРИЁМ\nКарточка № 0615\nВрач Морозова И. Б.\nКабинет 24\n19.03.1986 в 10:30\nОБРАЗЕЦ\nAll information is fictional and explicitly educational. No official emblems, medical instructions, signatures, modern barcodes, extra text, or logos.",
+  "expected_content": "Учебный архив\nТАЛОН НА ПРИЁМ\nКарточка № 0615\nВрач Морозова И. Б.\nКабинет 24\n19.03.1986 в 10:30\nОБРАЗЕЦ",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0022.png",
+  "actual_text": "Учебный архив\nТАЛОН НА ПРИЁМ\nКарточка № 0615\nВрач Морозова И. Б.\nКабинет 24\n19.03.1986 в 10:30\nОБРАЗЕЦ",
+  "transcription_source": "visual_review",
+  "review_note": "Семь строк. У номера карточки виден начальный нуль. Верхняя двойная кромка фиолетового штампа пересекает цифры 30 в поле времени, контуры обеих цифр различимы. Правый край талона потемнел от влаги.",
+  "sha256": "fd2f94489941534eb041ba07b1975ac39ed329e3737ad6a3b18a1e6040c9e209"
+}

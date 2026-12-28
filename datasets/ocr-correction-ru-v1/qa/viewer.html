@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OCR Correction RU v1 • Проверка корпуса</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.5 "Segoe UI",Arial,sans-serif;background:#f6f7f9;color:#1c2833;margin:0}
+main{max-width:1520px;margin:auto;padding:0 4vw 48px} header{display:flex;gap:15px;align-items:center;padding:26px 0 20px}
+header strong{background:#0d574e;color:#fff;padding:4px 9px;border-radius:5px;letter-spacing:1.2px;font-size:12px}
+header span{color:#566476;font-size:14px}h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,36px);letter-spacing:-1px;line-height:1.18;margin-bottom:18px}h2{font-size:19px;letter-spacing:-.4px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #cdd7de;gap:14px;margin-bottom:25px;padding:14px 0}
+.metrics strong{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums;display:block}
+.metrics span,.note{color:#526070;font-size:14px}.note{max-width:990px;margin:6px 0 18px}
+label{display:flex;flex-direction:column;font-weight:600;font-size:13px;gap:5px;color:#435361;min-width:0}
+select{border-radius:6px;border:1px solid #c9d2db;background:white;color:#152435;font:15px "Segoe UI",sans-serif;min-width:0;height:40px;padding:6px 9px}
+select:focus{outline:3px solid #8dc2bd}.inputs{display:grid;grid-template-columns:1.3fr 2.25fr 1fr 1fr 1.25fr;gap:12px;margin-bottom:14px}
+.panel{background:white;border:1px solid #d8dfe5;border-radius:10px;overflow:hidden}
+.view{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:18px;align-items:start}
+.folio{background:#e8edeF;padding:14px;display:flex;align-items:center;justify-content:center}
+#photo{position:relative;display:block;box-shadow:0 3px 10px #1c324118;max-width:100%;cursor:zoom-in}
+#photo img{display:block;width:100%}svg{position:absolute;inset:0;width:100%;height:100%}
+.view.large{grid-template-columns:1fr}.large #photo{cursor:zoom-out;max-width:100%!important}
+.head,.foot{display:flex;gap:14px;padding:11px 15px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.foot{font-size:13px;color:#455363;border-top:1px solid #dce1e7}
+.head{font-weight:600}.head small{color:#526070;font-weight:400}
+pre{font:14px/1.55 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:15px;max-height:380px;overflow:auto;border-top:1px solid #e6eaee}
+#gt{background:#f3faf8}#meta{font-size:13px;font-weight:500;color:#08675c}section{margin-top:28px}
+table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;font-size:14px;white-space:nowrap}th{background:#edf1f4}
+td,th{padding:9px 14px;text-align:right;border-bottom:1px solid #e4e8ec}td:first-child,th:first-child{text-align:left}
+.scroll{overflow:auto}.green{color:#006a5b}.orange{color:#a14212}
+@media(max-width:950px){.inputs{grid-template-columns:1fr 1.5fr}.view{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.metrics strong{font-size:23px}.folio{padding:8px}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>OCR · RU</strong><span>AIMask / AIGate &nbsp;·&nbsp; v1</span></header>
+<h1 id="heading">Проверка корпуса OCR Correction RU</h1>
+<div class="metrics" id="metrics"></div>
+<h2>Сверка текста и координат</h2>
+<p class="note" id="summary"></p>
+<div class="inputs">
+<label>Категория<select id="cat"></select></label>
+<label>Шаблон<select id="doc"></select></label>
+<label>Качество<select id="q"></select></label>
+<label>Движок<select id="engine"><option value="tesseract">Tesseract</option><option value="rapidocr">RapidOCR</option></select></label>
+<label>Разметка<select id="layer">
+<option value="entities">Сущности</option><option value="ref">Слова эталона</option>
+<option value="raw">Слова OCR</option><option value="lost">Потери текста</option><option value="off">Без разметки</option>
+</select></label>
+</div>
+<div class="view" id="view">
+<div class="panel">
+<div class="head"><span id="identifier"></span><small id="dims"></small></div>
+<div class="folio"><div id="photo" role="button" tabindex="0" aria-label="Увеличить или уменьшить страницу"><img id="page" alt="Синтетическая страница документа"><svg id="overlay"></svg></div></div>
+<div class="foot"><span id="legend"></span><span>Нажмите на лист для увеличения</span></div>
+</div>
+<div class="panel">
+<div class="head"><span>Распознанный текст</span><span id="meta"></span></div>
+<pre id="ocr"></pre><div class="head"><span>Эталон до рендеринга</span><small id="review"></small></div>
+<pre id="gt"></pre></div>
+</div>
+<section>
+<h2>Ошибки распознавания по страницам</h2>
+<p class="note">CER и WER рассчитаны до исправления текста. Показано среднее по страницам с учётом порядка чтения и всех пробелов. Одна и та же страница может быть распознана двумя движками. Выборки движков различаются объёмом.</p>
+<div class="panel scroll"><table><thead><tr><th>Качество</th><th>Движок</th><th>Страницы</th><th>Пустые</th><th>CER</th><th>WER</th><th>мс / стр.</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<section><h2>Состав выборки</h2><p class="note" id="selection"></p><p class="note" id="ig"></p></section>
+<section id="galsection" hidden>
+<h2>Оригиналы ImageGen</h2>
+<p class="note" id="galsummary"></p>
+<div class="inputs"><label>Оригинал<select id="gi"></select></label><label>Движок<select id="ge"><option value="rapidocr">RapidOCR</option><option value="tesseract">Tesseract</option></select></label></div>
+<div class="view"><div class="panel folio"><img id="gimage" alt="Оригинал вымышленного документа из ImageGen" style="width:100%;max-height:650px;object-fit:contain"></div>
+<div class="panel"><div class="head">Визуальная расшифровка</div><pre id="gref" style="background:#f3faf8"></pre>
+<div class="head">Распознанный текст</div><pre id="gocr"></pre></div></div>
+</section>
+</main>
+<script type="application/json" id="payload">__DATA__</script>
+<script>
+const el=id=>document.getElementById(id), data=JSON.parse(el('payload').textContent);
+const fmt=n=>n.toLocaleString("ru-RU"), pct=n=>(100*n).toLocaleString('ru-RU',{maximumFractionDigits:2})+'%';
+const cats={personal:'Персональные',banking:'Банковские',medical:'Медицина',hr:'Кадры',legal:'Юридические',government:'Госуслуги и ЖКХ',accounting:'Бухгалтерия',tables:'Таблицы',business:'Переписка',negative:'Без ПДн'};
+const qualities={clean:'Оригинал',scan:'Скан',phone:'Телефон',low:'Низкое',extreme:'Сложное'};
+function fill(id,options){el(id).replaceChildren(...Object.entries(options).map(([v,t])=>new Option(t,v)))}
+if(data.partial) el('heading').textContent+=' · пилот';
+for(const [n,t] of [[data.stats.documents,'исходных документов'],[data.stats.images,'программных изображений'],[data.pairs,'проверенных пар'],[data.prepared.count,'пар в подготовленном индексе']]){
+ const d=document.createElement('div'),s=document.createElement('strong'),m=document.createElement('span');
+ s.textContent=fmt(n);m.textContent=t;d.append(s,m);el('metrics').append(d)
+}
+el('summary').textContent='Доступно образцов — '+fmt(data.docs.length)+'. Выберите страницу, движок и слой разметки для сравнения с эталоном.';
+fill('cat',cats);fill('q',qualities);
+function docs(){fill('doc',Object.fromEntries(data.docs.filter(d=>d.category===el('cat').value).map(d=>[d.id,d.title])));show()}
+function show(){
+ const d=data.docs.find(o=>o.id===el('doc').value),q=el('q').value,p=d.pages[q];
+ const [text,ws,cer,wer,review]=p.ocr[el('engine').value],layer=el('layer').value;
+ el('identifier').textContent=d.id+'  /  '+d.template;el('dims').textContent=p.width+' × '+p.height+' px';
+ el('page').src=p.file; el('photo').style.maxWidth='min(100%, '+Math.round(780*p.width/p.height)+'px)';
+ el('meta').textContent='CER '+pct(cer)+'   ·   WER '+pct(wer);
+ el('review').textContent='На проверку выделено фрагментов — '+review;
+ for(const [id,v] of [['ocr',text||'Движок не вернул текст'],['gt',d.text]]){el(id).textContent=v;el(id).scrollTop=0}
+ const svg=el('overlay');svg.replaceChildren();svg.setAttribute('viewBox','0 0 '+p.width+' '+p.height);
+ function polygon(pts,label,color='#057868'){
+   const shape=document.createElementNS('http://www.w3.org/2000/svg','polygon');
+   shape.setAttribute('points',pts.map(z=>z.join(',')).join(' '));shape.setAttribute('fill',color);
+   shape.setAttribute('fill-opacity',.12);shape.setAttribute('stroke',color);shape.setAttribute('stroke-width',2);
+   const tip=document.createElementNS('http://www.w3.org/2000/svg','title');tip.textContent=label;shape.append(tip);svg.append(shape)
+ }
+ if(layer==='entities')p.entities.forEach(([pts,k,v])=>polygon(pts,k+' · '+v));
+ if(layer==='ref'||layer==='lost')p.words.forEach((pts,i)=>{let lost=p.lost.includes(i);if(lost||layer==='ref')polygon(pts,'Слово '+(i+1),lost?'#ae3610':'#057868')});
+ if(layer==='raw')ws.forEach(([[x,y,a,b],l,r,c])=>polygon([[x,y],[a,y],[a,b],[x,b]],text.slice(l,r)+' · '+pct(c),c<.65?'#ae3610':'#057868'));
+ el('legend').textContent=({entities:'Сущности · '+p.entities.length,ref:'Слова · '+p.words.length+'    Перекрыто или утрачено · '+p.lost.length,raw:'Оранжевым отмечена уверенность ниже 65%',lost:'Перекрыто или утрачено · '+p.lost.length,off:'Исходное изображение'})[layer]
+}
+el('cat').onchange=docs;for(const key of ['doc','q','layer','engine'])el(key).onchange=show;
+el('photo').onclick=()=>el('view').classList.toggle('large');
+el('photo').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();el('photo').click()}};
+for(const q of Object.keys(qualities))for(const eng of ['tesseract','rapidocr']){
+ const s=data.stats.ocr[eng+'.'+q],tr=document.createElement('tr');
+ for(const v of [qualities[q],eng==='tesseract'?'Tesseract':'RapidOCR',fmt(s.pages),fmt(s.empty),pct(s.mean_page_cer),pct(s.mean_page_wer),fmt(s.mean_ms)]){
+  const td=document.createElement('td');td.textContent=v;tr.append(td)
+ }
+ el('rows').append(tr)
+}
+const s=data.prepared;
+el('selection').textContent='В индексе '+fmt(s.changed)+' пар с ошибками и '+fmt(s.unchanged)+' без изменений ('+pct(s.unchanged_fraction)+'). Проверка пар выполнена автоматически по исходному тексту, геометрии и операциям выравнивания.';
+el('ig').textContent='Отдельно хранятся оригиналы ImageGen ('+(data.gen.originals||0)+') и программные производные ('+(data.gen.derivatives||0)+'). Они не участвуют в расчёте показателей программного корпуса.';
+if(data.gallery.length){
+ el('galsection').hidden=false;
+ el('galsummary').textContent='В этой версии отчёта доступно оригиналов — '+data.gallery.length+'. Текст сверяли с изображением. Неподтверждённые чтения оставлены для разметки.';
+ const labels={...cats,handwritten:'Рукопись',unusual:'Прочее'};
+ fill('gi',Object.fromEntries(data.gallery.map(g=>[g.id,g.id+' · '+(labels[g.cat]||g.cat)])));
+ const display=()=>{const item=data.gallery.find(it=>it.id===el('gi').value);el('gimage').src=item.url;el('gref').textContent=item.ref||'Ожидает разметки';el('gocr').textContent=item.readings[el('ge').value]||'Движок не вернул текст'};
+ el('gi').onchange=el('ge').onchange=display;display()
+}
+el('cat').value='banking';el('q').value='phone';docs()
+</script></body></html>

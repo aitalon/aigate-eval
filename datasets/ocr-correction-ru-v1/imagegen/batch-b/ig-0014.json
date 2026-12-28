@@ -1,0 +1,18 @@
+{
+  "id": "ig-0014",
+  "category": "hr",
+  "prompt": "Use case: photorealistic-natural. A genuine-looking photograph of a fictional Russian document for a synthetic OCR dataset. Overhead documentary photo of a short Russian vacation request handwritten in neat, legible, slightly slanted cursive blue ballpoint on an unlined sheet with a creased middle. The letter is offset a little clockwise, on a scratched dark blue office desk in a pool of light from a warm lamp. The addressee occupies two lines aligned to the right, then a centered heading and a separate left-aligned body paragraph and date. Only an unlettered green pencil at the edge; no signature, no stamp.\nVerbatim Cyrillic text, keeping the line breaks:\nДиректору ООО «Тестовый бор»\nот Галеевой Лилии\nЗаявление\nПрошу предоставить мне\nежегодный отпуск\nс 03.08.2026 по 16.08.2026\nДата подачи 20.07.2026\nУчебный образец\nAll data and entities are invented. Keep each line sharply legible. No other text anywhere, no logos, machine codes, real bank information or official marks.",
+  "expected_content": "Директору ООО «Тестовый бор»\nот Галеевой Лилии\nЗаявление\nПрошу предоставить мне\nежегодный отпуск\nс 03.08.2026 по 16.08.2026\nДата подачи 20.07.2026\nУчебный образец",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0014.png",
+  "actual_text": "Директору ООО «Тестовый бор»\nот Галеевой Лилии\nЗаявление\nПрошу предоставить мне\nежегодный отпуск\nс 03.08.2026 по 16.08.2026\nДата подачи 20.07.2026\nУчебный образец",
+  "transcription_source": "visual_review",
+  "review_note": "Визуально проверены восемь рукописных строк на листе со сгибами при боковом свете. Все три даты различимы, регистр и переносы сохранены.",
+  "sha256": "614ef4b6b9e989f807e24d33af93f56cb42f5a9ce6dc12581306f41cfb007498"
+}

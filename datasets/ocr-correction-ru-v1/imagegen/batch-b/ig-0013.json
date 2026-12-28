@@ -1,0 +1,18 @@
+{
+  "id": "ig-0013",
+  "category": "medical",
+  "prompt": "Use case: photorealistic-natural. A genuine-looking photograph of a fictional Russian document for a synthetic OCR dataset. Slightly skewed, lived-in faded photocopy of a Russian teaching lab results slip, photographed close up in a clear plastic page sleeve. Matte shadow on one edge, subtle glare over the blank perforated margin, pale blue grey filing tray underneath. Realistic crisp dark toner with a few copier flecks, a compact header, tabular columns with thin faded rules between results, sans serif. Fill the frame with the entire slip, no blank background or additional sheets. It is fictitious classroom data, not medical advice.\nVerbatim Cyrillic text, keeping the line breaks:\nВЫПИСКА ИЗ ЖУРНАЛА\nУчебная лаборатория «Лён»\nПроба № 4068\nДата 09.06.2026\nПоказатель    Результат\nГемоглобин    131 г/л\nГлюкоза    4,8 ммоль/л\nБелок    72 г/л\nДанные вымышлены\nAll data and entities are invented. Keep each line sharply legible. No other text anywhere, no logos, machine codes, real bank information or official marks.",
+  "expected_content": "ВЫПИСКА ИЗ ЖУРНАЛА\nУчебная лаборатория «Лён»\nПроба № 4068\nДата 09.06.2026\nПоказатель    Результат\nГемоглобин    131 г/л\nГлюкоза    4,8 ммоль/л\nБелок    72 г/л\nДанные вымышлены",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0013.png",
+  "actual_text": "ВЫПИСКА ИЗ ЖУРНАЛА\nУчебная лаборатория «Лён»\nПроба № 4068\nДата 09.06.2026\nПоказатель\tРезультат\nГемоглобин\t131 г/л\nГлюкоза\t4,8 ммоль/л\nБелок\t72 г/л\nДанные вымышлены",
+  "transcription_source": "visual_review",
+  "review_note": "Девять строк. Блики на левом крае файла не закрывают текст. Ячейки таблицы разделены табуляцией, сверены номера, единицы измерения и десятичная запятая.",
+  "sha256": "b38980de6eeaed7a2b5ee242de8737ffb1b9aeaaf3e864dc8f7926b2ad38beba"
+}

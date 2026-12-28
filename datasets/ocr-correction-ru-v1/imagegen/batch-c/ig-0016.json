@@ -1,0 +1,18 @@
+{
+  "id": "ig-0016",
+  "category": "accounting",
+  "prompt": "Use case: photorealistic-natural. For a fictional Russian OCR training collection. A square close-up photo in a fluorescent-lit warehouse. In the foreground a worker's adult left hand in a grey knit work glove holds the bottom left edge of a thin slightly bowed A5 shipping slip upright in front of softly blurred cardboard boxes. Paper edge nicked and a diagonal crease, tiny dirt smudge, slightly tilted camera. A blocky dot-matrix Cyrillic printout with a centered heading, supplier, delivery information and a 2-column ruled list; monospaced ink. Text should fill most of photo. Hand should avoid all text.\nThe text must be exactly the following Russian lines:\nТОВАРНАЯ НАКЛАДНАЯ № 581\nСклад «Медный лёд»\nОтгрузка 23.11.2025\nТовар    Количество\nМуфта    16 шт.\nКлапан    8 шт.\nУЧЕБНЫЙ ОБРАЗЕЦ\nNo extra words, numbers, logos, watermarks, machine-readable codes or real personal data. Keep all letters legible.",
+  "expected_content": "ТОВАРНАЯ НАКЛАДНАЯ № 581\nСклад «Медный лёд»\nОтгрузка 23.11.2025\nТовар    Количество\nМуфта    16 шт.\nКлапан    8 шт.\nУЧЕБНЫЙ ОБРАЗЕЦ",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0016.png",
+  "actual_text": "ТОВАРНАЯ НАКЛАДНАЯ № 581\nСклад «Медный лёд»\nОтгрузка 23.11.2025\nТовар  Количество\nМуфта  16 шт.\nКлапан  8 шт.\nУЧЕБНЫЙ ОБРАЗЕЦ",
+  "transcription_source": "visual_review",
+  "review_note": "Семь строк матричной печати полностью видны. Между ячейками таблицы поставлены два пробела. Перчатка закрывает только край листа.",
+  "sha256": "784b0a2c80ae8e87b5c0b41923af1386bebf5b8e1674bb1e4e1b288b83d63776"
+}

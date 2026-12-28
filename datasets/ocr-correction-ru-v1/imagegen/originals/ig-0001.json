@@ -1,0 +1,18 @@
+{
+  "id": "ig-0001",
+  "category": "personal",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Square handheld phone photo at a slight angle of an old folded pale blue library registration slip on a scuffed oak circulation desk. The small landscape card almost fills the frame. Worn rounded corners, a soft crease across the middle. Bold narrow sans serif heading; dark typewritten Cyrillic data on horizontal rules. A brass paper clip at the edge. No portrait.\nVerbatim text only, with line breaks and Russian orthography:\nУЧЕБНЫЙ ОБРАЗЕЦ\nКарточка читателя № 4081\nБиблиотека «Тихий мыс»\nОрлова Яна Олеговна\nАбонемент 3 • Зал 6\nВыдана 18.09.2025\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "УЧЕБНЫЙ ОБРАЗЕЦ\nКарточка читателя № 4081\nБиблиотека «Тихий мыс»\nОрлова Яна Олеговна\nАбонемент 3 • Зал 6\nВыдана 18.09.2025",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0001.png",
+  "actual_text": "УЧЕБНЫЙ ОБРАЗЕЦ\nКарточка читателя № 4081\nБиблиотека «Тихий мыс»\nОрлова Яна Олеговна\nАбонемент 3 • Зал 6\nВыдана 18.09.2025",
+  "transcription_source": "visual_review",
+  "review_note": "Видны шесть строк. Сгиб и скрепка не закрывают текст.",
+  "sha256": "05c66b7ffaa9c863881ef32a1216618b9537d2604132ae8439716bdd70c8d8e6"
+}

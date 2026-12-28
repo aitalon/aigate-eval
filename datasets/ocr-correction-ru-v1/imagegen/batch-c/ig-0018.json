@@ -1,0 +1,18 @@
+{
+  "id": "ig-0018",
+  "category": "handwritten",
+  "prompt": "Use case: photorealistic-natural. For a fictional Russian OCR training collection. A square candid phone photo of a pale yellow square paper note stuck to a metal office filing cabinet, one corner peeling away, soft side light on the paper and the faint shadow of a paper clip. The note fills nearly the entire photo. A reminder of a meeting in naturally connected, right-slanting, highly legible handwritten Cyrillic in ordinary blue ballpoint, varying pressure and spontaneous line spacing. Six handwritten lines, the one with the room number underlined. No print anywhere.\nThe text must be exactly the following Russian lines:\nВстреча в четверг\n18 июня, 11:30\nКабинет 406\nВзять папку\nи два эскиза\nНе опаздывать!\nNo extra words, numbers, logos, watermarks, machine-readable codes or real personal data. Keep all letters legible.",
+  "expected_content": "Встреча в четверг\n18 июня, 11:30\nКабинет 406\nВзять папку\nи два эскиза\nНе опаздывать!",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0018.png",
+  "actual_text": "Встреча в четверг\n18 июня, 11:30\nКабинет 406\nВзять папку\nи два эскиза\nНе опаздывать!",
+  "transcription_source": "visual_review",
+  "review_note": "Шесть строк на жёлтой бумаге прочитаны визуально. Подчёркнут номер 406. Время 11:30, в конце последней строки восклицательный знак.",
+  "sha256": "4e017d56b37533d20eb27935697bd8e77e73238a8b4875a69d30fc3f118dab7d"
+}

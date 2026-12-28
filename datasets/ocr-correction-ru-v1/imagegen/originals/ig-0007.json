@@ -1,0 +1,18 @@
+{
+  "id": "ig-0007",
+  "category": "government",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Phone photo of a slightly rumpled, torn-off pastel green utility payment stub resting against a dark windowsill. Blue boxed meter fields, condensation drop on lower blank margin. Shadows from blinds. Avoid official symbols. Show all four corners.\nVerbatim text only, with line breaks and Russian orthography:\nУчебная квитанция ЖКХ\nУчасток «Речной двор»\nПериод — март 2026\nЛицевой счёт 00034810\nВода   6,3 м³\nТепло   0,8 Гкал\nИтого 2 306,94 руб.\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "Учебная квитанция ЖКХ\nУчасток «Речной двор»\nПериод — март 2026\nЛицевой счёт 00034810\nВода   6,3 м³\nТепло   0,8 Гкал\nИтого 2 306,94 руб.",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0007.png",
+  "actual_text": "Учебная квитанция ЖКХ\nУчасток «Речной двор»\nПериод — март 2026\nЛицевой счёт 00034810\nВода 6,3 м³\nТепло 0,8 Гкал\nИтого 2 306,94 руб.",
+  "transcription_source": "visual_review",
+  "review_note": "Видны семь строк, включая три начальных нуля и надстрочную тройку. Тени не закрывают текст.",
+  "sha256": "7dc287e313125a92b48ef55f4fc98f5b257e063b7526b44a61e7856c9d785c69"
+}
