@@ -1,0 +1,18 @@
+{
+  "id": "ig-0029",
+  "category": "accounting",
+  "prompt": "Use case: photorealistic-natural. Fictional document for a Russian OCR training corpus. A realist portrait phone photo, extreme close up of a crumpled and sun-faded pale grey thermal cash receipt lying on an old dark walnut wooden countertop near indirect daylight. Thin curled edges, soft fold and faded patches. Close framing, whole narrow receipt visible. Standard small compact monospace thermal printer font, the small articles immediately below each item name are crisp enough to read, amounts aligned at the right edge of the paper. Include exactly these three purchases and the sum. No QR, no barcode or fiscal symbols.\nExact printed text in Russian, preserving line breaks:\nМАГАЗИН «ДЕМО»\nЧЕК № 094\n05.02.2025  09:18\nПапка        46,00\nарт. 830-145\nСкобы        38,50\nарт. 015-903\nБлокнот      72,00\nарт. 605-447\nИТОГО       156,50\nОБРАЗЕЦ\nAll details invented. Preserve Russian spelling. No extra wording, watermarks, logos, real personal information or addresses.",
+  "expected_content": "МАГАЗИН «ДЕМО»\nЧЕК № 094\n05.02.2025  09:18\nПапка        46,00\nарт. 830-145\nСкобы        38,50\nарт. 015-903\nБлокнот      72,00\nарт. 605-447\nИТОГО       156,50\nОБРАЗЕЦ",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0029.png",
+  "actual_text": "МАГАЗИН «ДЕМО»\nЧЕК № 094\n05.02.2025  09:18\nПапка  46,00\nарт. 830-145\nСкобы  38,50\nарт. 015-903\nБлокнот  72,00\nарт. 605-447\nИТОГО  156,50\nОБРАЗЕЦ",
+  "transcription_source": "visual_review",
+  "review_note": "Одиннадцать строк. Проверены цифры каждого артикула и ведущие нули в номере чека и у скоб. Колонки разделены двумя пробелами.",
+  "sha256": "5334f2dbd1752fb64a8726b2e2b16d3e520c1fdcc6d6147fc9c12385e2203bdf"
+}

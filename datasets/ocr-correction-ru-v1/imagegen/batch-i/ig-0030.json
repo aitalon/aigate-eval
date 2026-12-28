@@ -1,0 +1,18 @@
+{
+  "id": "ig-0030",
+  "category": "hr",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. A square candid camera phone photograph of a slightly skewed printed HR department order lying on a light oak work desk with a binder clip. A single broad sheet fills the frame. Dramatic morning light from one side. Heading and main text printed in black, realistic office typography, plus two brief handwritten blue-ink marginal notes. Place only the last two lines «В архив» and «до пятницы» as handwritten notes on the right-hand margin with a curved pen arrow. All other lines are black laser print. Fictional company, no official insignia.\nVerbatim text only, with line breaks and Russian orthography:\nООО «Полуденный звон»\nОТДЕЛ КАДРОВ\nУчебный приказ № 407\nот 14.09.2026\nНазначить Котову Е. В.\nответственной за учёт\nрабочего времени.\nВ архив\nдо пятницы\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "ООО «Полуденный звон»\nОТДЕЛ КАДРОВ\nУчебный приказ № 407\nот 14.09.2026\nНазначить Котову Е. В.\nответственной за учёт\nрабочего времени.\nВ архив\nдо пятницы",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0030.png",
+  "actual_text": "ООО «Полуденный звон»\nОТДЕЛ КАДРОВ\nУчебный приказ № 407\nот 14.09.2026\nНазначить Котову Е. В.\nответственной за учёт\nрабочего времени.\nВ архив\nдо пятницы",
+  "transcription_source": "visual_review",
+  "review_note": "Прочитаны семь печатных строк, затем две рукописные заметки на правом поле сверху вниз. Нарисованная стрелка в текст не включена.",
+  "sha256": "1575f950e88567f159ba5baef8368c5d8985fdb749bd84ee807fe745f66c0c19"
+}

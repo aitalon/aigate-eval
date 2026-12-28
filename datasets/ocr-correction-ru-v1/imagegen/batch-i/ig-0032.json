@@ -1,0 +1,18 @@
+{
+  "id": "ig-0032",
+  "category": "handwritten",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Square angle shot, documentary phone photograph of a slightly creased yellow lined note page lying diagonally on a dark rubber equipment repair bench next to an unmarked multimeter, with red test leads trailing outside the image. Paper fills most of the frame, strong overhead lighting and realistic small repair dust flecks. Write ALL six lines in ordinary natural handwritten Russian blue ballpoint cursive, with the device model and serial number in carefully handwritten Latin block letters and digits, underline the serial number once. The only text visible in the frame is on the note.\nVerbatim text only, with line breaks and Russian orthography:\nПроверить прибор\nМодель XR-508\nСерия QF-78125\nЗаменить кабель.\nПовторный замер\nв пятницу.\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "Проверить прибор\nМодель XR-508\nСерия QF-78125\nЗаменить кабель.\nПовторный замер\nв пятницу.",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0032.png",
+  "actual_text": "Проверить прибор\nМодель XR-508\nСерия QF-78125\nЗаменить кабель.\nПовторный замер\nв пятницу.",
+  "transcription_source": "visual_review",
+  "review_note": "Рукопись из шести строк. Отдельно визуально сверены XR-508 и подчёркнутая серия QF-78125. Модель и серия прочитаны как латиница, подчёркивание не включено.",
+  "sha256": "bbda6c74966380e3cdddb79bb3dad9bd0af52327c612d5c87391d7d3552938b4"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ig-0027",
+  "category": "tables",
+  "prompt": "Use case: photorealistic-natural. Fictional document for a Russian OCR training corpus. A candid landscape smartphone photograph of a printed inventory review table in a transparent plastic filing sleeve on a grey office desk with the punched holes visible on the left. A narrow band of reflected light crosses a blank fold, the sleeve has creases and rub marks. The single printed page fills the frame. Wide four-column table with a light emerald header, three data rows, all text in sharp black sans serif. Keep all values readable. A warehouse operator has circled the number 28 in blue ballpoint and written “29?” immediately to its right. A red handwritten note “сверить” below the table points to the last row with an arrow. No other handwriting.\nExact printed text in Russian, preserving line breaks:\nСВЕРКА ОСТАТКОВ\nТовар    Сектор    План    Факт\nБолт    А3    30    28\nГайка    Б6    45    45\nШайба    В1    70    67\nAll details invented. Preserve Russian spelling. No extra wording, watermarks, logos, real personal information or addresses.",
+  "expected_content": "СВЕРКА ОСТАТКОВ\nТовар    Сектор    План    Факт\nБолт    А3    30    28\nГайка    Б6    45    45\nШайба    В1    70    67\n29?\nсверить",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0027.png",
+  "actual_text": "СВЕРКА ОСТАТКОВ\nТовар  Сектор  План  Факт\nБолт  А3  30  28 29?\nГайка  Б6  45  45\nШайба  В1  70  67\nсверить",
+  "transcription_source": "visual_review",
+  "review_note": "Заголовок и четыре столбца видны сквозь файл. В ячейке «Факт» у болта обведено 28 и синей ручкой рядом дописано «29?». Красная пометка «сверить» под таблицей указывает на 67. При расшифровке столбцы отделены двумя пробелами, буквенные коды секторов прочитаны как кириллица.",
+  "sha256": "8638dc699a36295616f32d992707f96b17c3eb03c35d5220722071a7b510d195"
+}

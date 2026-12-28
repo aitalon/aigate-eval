@@ -1,0 +1,18 @@
+{
+  "id": "ig-0024",
+  "category": "personal",
+  "prompt": "Use case: photorealistic-natural. Synthetic OCR correction dataset for Russian language educational documents. Realistic phone photo of an explicitly fictitious Russian passport-office classroom questionnaire, a small landscape form on light blue matte card stock, a copper clipboard clamp and a cracked brown lino desk. A single blue stamp with only the words from the very first line is angled in the upper margin. The next line is a bold centered title. Printed field labels in black serif and handwritten responses in carefully legible blue ballpoint. Upper left corner of the paper folded and a slant from handheld perspective. A student exercise only, no passport visual appearance, no image of an ID, no portrait, no real office forms, no verification elements, no state symbols or official logo.\nShow ONLY the following fictional Russian text, verbatim, preserving line breaks:\nУЧЕБНЫЙ ОБРАЗЕЦ\nАнкета паспортного стола\nЗаявка № 072\nФамилия Беседина\nИмя Дарья\nОтчество Ильинична\nДата рождения 18.04.1988\nПричина обращения\nЗамена анкеты\nRespect these exact line breaks and Cyrillic spelling. All data are invented. No real organizations, no logos, signatures, security elements, QR codes, other text or watermarks.",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0024.png",
+  "actual_text": "УЧЕБНЫЙ ОБРАЗЕЦ\nАнкета паспортного стола\nЗаявка № 072\nФамилия Беседина\nИмя Дарья\nОтчество Ильинична\nДата рождения 18.04.1988\nПричина обращения\nЗамена анкеты",
+  "transcription_source": "visual_review",
+  "review_note": "Девять строк. Штамп вверху слева и номер заявки прочитаны отдельно. Поля фамилии, имени, отчества, даты рождения и причины заполнены синей ручкой, строки различимы.",
+  "sha256": "c54d5e42d4a4cde98b4654f2d1e886008cb717d1db0848bfbd24c217d2063ca5",
+  "expected_content": "УЧЕБНЫЙ ОБРАЗЕЦ\nАнкета паспортного стола\nЗаявка № 072\nФамилия Беседина\nИмя Дарья\nОтчество Ильинична\nДата рождения 18.04.1988\nПричина обращения\nЗамена анкеты"
+}

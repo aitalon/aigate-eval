@@ -1,0 +1,18 @@
+{
+  "id": "ig-0031",
+  "category": "legal",
+  "prompt": "Use case: photorealistic-natural. A realistic, candid photo or scan of a fictional Russian-language training document for an OCR corpus. Naturalistic oblique close-up of a single printed classroom exercise on a pale ivory sheet of paper resting on a navy presentation folder. Large folded lower corner throws a distinct triangular shadow across a blank margin. A sturdy brass clip and a soft pencil on the desk. Bold centered serif heading, formal typewritten flush-left text underneath. Bright red printed «УЧЕБНЫЙ ОБРАЗЕЦ» in the headline and «НЕДЕЙСТВИТЕЛЬНА» beneath the text. Clearly a dummy teaching prop, no signatures or official symbols.\nVerbatim text only, with line breaks and Russian orthography:\nУЧЕБНЫЙ ОБРАЗЕЦ\nДОВЕРЕННОСТЬ № 028\nг. Светлогорье 08.04.2026\nМастерская «Ледяной сад»\nдоверяет Н. И. Морозовой\nполучить макеты изделий.\nСрок до 12.04.2026\nНЕДЕЙСТВИТЕЛЬНА\nMake every printed line legible. All names and data are invented. No other lettering, no official emblems, no genuine credentials, no watermarks, no logos or machine-readable codes.",
+  "expected_content": "УЧЕБНЫЙ ОБРАЗЕЦ\nДОВЕРЕННОСТЬ № 028\nг. Светлогорье 08.04.2026\nМастерская «Ледяной сад»\nдоверяет Н. И. Морозовой\nполучить макеты изделий.\nСрок до 12.04.2026\nНЕДЕЙСТВИТЕЛЬНА",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0031.png",
+  "actual_text": "УЧЕБНЫЙ ОБРАЗЕЦ\nДОВЕРЕННОСТЬ № 028\nг. Светлогорье 08.04.2026\nМастерская «Ледяной сад»\nдоверяет Н. И. Морозовой\nполучить макеты изделий.\nСрок до 12.04.2026\nНЕДЕЙСТВИТЕЛЬНА",
+  "transcription_source": "visual_review",
+  "review_note": "Все восемь строк видны. Загнутый угол и зажим находятся за пределами текста. Между городом и датой один пробел.",
+  "sha256": "21ccaeb7eabbb98aab2989916c3246fccaf2d5dae022880e3dba5115bddaf914"
+}

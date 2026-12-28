@@ -1,0 +1,18 @@
+{
+  "id": "ig-0026",
+  "category": "medical",
+  "prompt": "Use case: photorealistic-natural. Synthetic OCR correction dataset for Russian language educational documents. Portrait handheld candid photograph looking down at a light yellow paper referral slip held by one bare hand on the left blank edge, a brightly lit hospital corridor out of focus behind it, no people in background, no readable signs. The paper is curved by the fingers, natural fluorescent light. The slip itself fills nearly the entire frame in focus. Small blue ruled horizontal lines, broad dark blue sans serif typography in header, clear printed Cyrillic in black underneath. Slight perspective skew, with one lower corner wrinkled. Educational medical paperwork only, no recommendations or prescriptions. No additional decoration or text.\nShow ONLY the following fictional Russian text, verbatim, preserving line breaks:\nУчебная поликлиника\nНАПРАВЛЕНИЕ № 496\nКабинет диагностики\nПациент Талова И. К.\nИсследование ЭКГ\nДата 07.12.2026\nВремя 09:20\nКабинет 108\nМАКЕТ\nRespect these exact line breaks and Cyrillic spelling. All data are invented. No real organizations, no logos, signatures, security elements, QR codes, other text or watermarks.",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0026.png",
+  "actual_text": "Учебная поликлиника\nНАПРАВЛЕНИЕ № 496\nКабинет диагностики\nПациент Талова И. К.\nИсследование ЭКГ\nДата 07.12.2026\nВремя 09:20\nКабинет 108\nМАКЕТ",
+  "transcription_source": "visual_review",
+  "review_note": "Девять строк. Рука закрывает только левое поле. Инициалы, номер направления, дата, время и номер кабинета читаются полностью.",
+  "sha256": "68984dae1ee838e2c79ebaa218e785c71dbebe38b8a7a8538c26159d2c51d5a9",
+  "expected_content": "Учебная поликлиника\nНАПРАВЛЕНИЕ № 496\nКабинет диагностики\nПациент Талова И. К.\nИсследование ЭКГ\nДата 07.12.2026\nВремя 09:20\nКабинет 108\nМАКЕТ"
+}

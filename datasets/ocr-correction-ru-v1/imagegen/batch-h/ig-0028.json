@@ -1,0 +1,18 @@
+{
+  "id": "ig-0028",
+  "category": "government",
+  "prompt": "Use case: photorealistic-natural. Fictional document for a Russian OCR training corpus. A close-up square archival photograph from above, small fragile fragment of an old fictional municipal tax notice in Russian, warm yellowed fibrous paper lying at a slight angle on muted green felt in an archive. A skinny rust stain from an old metal staple on the top left edge, torn lower margin fading into a band of bare paper, a subtle vertical crease in the middle, hints of ink bleed. The surviving section has a complete and fully readable block of eight short lines of worn typewritten Cyrillic text and one bold centred heading. Ensure the first and last printed lines lie completely on the surviving section. No official logos, stamps, signatures, marks of authenticity or payment details.\nExact printed text in Russian, preserving line breaks:\nНАЛОГОВОЕ УВЕДОМЛЕНИЕ\nУЧЕБНЫЙ ОБРАЗЕЦ\nИсх. № 1058\n12 марта 1998 года\nПосёлок Учебный\nНалог на имущество\nПериод 1997 год\nНачислено 84 руб. 30 коп.\nЛист 2\nAll details invented. Preserve Russian spelling. No extra wording, watermarks, logos, real personal information or addresses.",
+  "expected_content": "НАЛОГОВОЕ УВЕДОМЛЕНИЕ\nУЧЕБНЫЙ ОБРАЗЕЦ\nИсх. № 1058\n12 марта 1998 года\nПосёлок Учебный\nНалог на имущество\nПериод 1997 год\nНачислено 84 руб. 30 коп.\nЛист 2",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0028.png",
+  "actual_text": "НАЛОГОВОЕ УВЕДОМЛЕНИЕ\nУЧЕБНЫЙ ОБРАЗЕЦ\nИсх. № 1058\n12 марта 1998 года\nПосёлок Учебный\nНалог на имущество\nПериод 1997 год\nНачислено 84 руб. 30 коп.\nЛист 2",
+  "transcription_source": "visual_review",
+  "review_note": "Прочитаны девять строк машинописи. Уведомление датировано 1998 годом, период начисления 1997 год. Уголок со скобой и рваный край поля не задевают текст.",
+  "sha256": "ae363be966da8b922296addd1f2a7f1cb4de120c626d0d179f2fa040ea75715c"
+}

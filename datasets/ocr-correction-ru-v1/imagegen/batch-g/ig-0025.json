@@ -1,0 +1,18 @@
+{
+  "id": "ig-0025",
+  "category": "banking",
+  "prompt": "Use case: photorealistic-natural. Synthetic OCR correction dataset for Russian language educational documents. Tall phone photo of a small, heavily worn Russian mock bank statement emerging from an old leather folder. Folded white paper has grey crumples, a damaged edge, two punch holes, faded black dot matrix printing. A hard diagonal shadow falls across the right part of the transaction table like afternoon sun through Venetian blinds. Dark rustic matte background is a narrow frame. The statement itself fills almost the entire frame, every character legible even in shadow. The first line is bold, remaining lines typewriter font. Align the last four rows as a compact three-column ledger including the header. No real bank names or actual account numbers. Training sample.\nShow ONLY the following fictional Russian text, verbatim, preserving line breaks:\nУЧЕБНАЯ ВЫПИСКА\nБанк «Тестовые дали»\nПериод с 01.03 по 31.03.2025\nСчёт макета № 0038\nВалюта руб.\nДата    Операция    Сумма\n04.03    Взнос    8400,00\n11.03    Оплата    1200,50\n25.03    Возврат    340,00\nДля разбора на занятии\nRespect these exact line breaks and Cyrillic spelling. All data are invented. No real organizations, no logos, signatures, security elements, QR codes, other text or watermarks.",
+  "source": "imagegen",
+  "generation_parameters": {
+    "tool": "image_gen",
+    "transparent_background": false
+  },
+  "verification_status": "visually_transcribed",
+  "verified": true,
+  "filename": "ig-0025.png",
+  "actual_text": "УЧЕБНАЯ ВЫПИСКА\nБанк «Тестовые дали»\nПериод с 01.03 по 31.03.2025\nСчёт макета № 0038\nВалюта руб.\nДата\tОперация\tСумма\n04.03\tВзнос\t8400,00\n11.03\tОплата\t1200,50\n25.03\tВозврат\t340,00\nДля разбора на занятии",
+  "transcription_source": "visual_review",
+  "review_note": "Десять строк на состаренной бумаге. Проверены ведущие нули и десятичные запятые под полосами тени. Колонки разделены табуляцией, пунктир под заголовком таблицы отнесён к графическому оформлению.",
+  "sha256": "886cdf5764880651956b3537f8f35b1d484146e3b92ce2ef9cfcb7d5e01d4037",
+  "expected_content": "УЧЕБНАЯ ВЫПИСКА\nБанк «Тестовые дали»\nПериод с 01.03 по 31.03.2025\nСчёт макета № 0038\nВалюта руб.\nДата    Операция    Сумма\n04.03    Взнос    8400,00\n11.03    Оплата    1200,50\n25.03    Возврат    340,00\nДля разбора на занятии"
+}
